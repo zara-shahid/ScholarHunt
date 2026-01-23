@@ -15,11 +15,10 @@ export default function Home() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-6xl md:text-7xl font-black mb-6 bg-gradient-to-r from-orange-600 via-red-600 to-pink-600 bg-clip-text text-transparent">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-6 bg-gradient-to-r from-orange-600 via-red-600 to-pink-600 bg-clip-text text-transparent">
             SCHOLARHUNT
           </h1>
-          
-          <p className="text-2xl md:text-3xl font-bold text-gray-800 mb-4">
+          <p className="text-xl sm:text-2xl md:text-3xl font-bold text-gray-800 mb-4">
             Stop Searching. Start Finding.
           </p>
           

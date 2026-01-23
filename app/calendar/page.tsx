@@ -42,7 +42,7 @@ export default function CalendarPage() {
     <div className="min-h-screen bg-gradient-to-br from-gray-900 via-red-900 to-orange-900 py-12">
       <div className="container mx-auto px-4">
         <div className="text-center mb-8">
-          <h1 className="text-5xl font-black mb-4 text-white">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-black mb-4 text-white">
             DEADLINE WAR ROOM
           </h1>
           <p className="text-xl text-orange-200">
