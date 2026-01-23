@@ -53,7 +53,7 @@ ScholarHunt is an **AI-powered scholarship aggregator** that:
 
 ## 🎥 Demo
 
-**Live Site:** [scholarhunt.vercel.app](https://scholarhunt.vercel.app)
+**Live Site:** [scholarhunt.vercel.app](https://scholarhunt-alpha.vercel.app/)
 
 **Video Demo:** [Link to your demo video]
 
@@ -83,7 +83,7 @@ ScholarHunt is an **AI-powered scholarship aggregator** that:
 ## 🚀 Setup & Installation
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/scholarhunt.git
+git clone https://github.com/zara-shahid/ScholarHunt.git
 cd scholarhunt
 
 # Install dependencies
@@ -119,7 +119,7 @@ npm run dev
 
 ## 📜 License
 
-MIT License - Built for LAVAPUNK 2025 Hackathon
+MIT License - Built for LAVAPUNK 2026 Hackathon
 
 ## 🙏 Acknowledgments
 
