@@ -90,7 +90,7 @@ export default function SearchPage() {
         setScholarships(data.scholarships);
       }
       
-      const uniqueCategories = [...new Set(data.scholarships.map((s: Scholarship) => s.category))];
+      const uniqueCategories: string[] = Array.from(new Set(data.scholarships.map((s: Scholarship) => s.category)));
       setCategories(uniqueCategories);
       
       setLoading(false);
