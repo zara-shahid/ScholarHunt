@@ -10,6 +10,7 @@ export interface Scholarship {
   source: string;
   description: string;
   aiMatchScore?: number;
+  aiVerified?: boolean; 
   createdAt: string;
 }
 
