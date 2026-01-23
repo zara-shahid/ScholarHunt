@@ -1,0 +1,3162 @@
+{
+  "total": 180,
+  "lastUpdated": "2026-01-23T17:12:22.183553",
+  "scholarships": [
+    {
+      "id": "8dfec8cb-553a-477f-93b4-8346537f3e08",
+      "title": "Future in Engineering Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-02-15",
+      "eligibility": [
+        "Community service experience",
+        "GPA 3.5 or higher",
+        "First-generation college students"
+      ],
+      "category": "Healthcare",
+      "url": "https://bold.org/scholarships/7479fde3",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "651e50e8-fe44-4a0c-b1c3-cf3dee03359b",
+      "title": "Leadership in Engineering Scholarship",
+      "amount": "$500",
+      "deadline": "2026-03-30",
+      "eligibility": [
+        "US Citizens",
+        "Essay required",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/d41f665e",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "590d263b-4d0e-4910-a8f1-c33414a0a974",
+      "title": "Achievement in Education Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-02-11",
+      "eligibility": [
+        "Demonstrate financial need",
+        "International students welcome",
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/d5b22cd2",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "56d20ee0-7743-4b43-ae49-cc98582e8416",
+      "title": "Leadership in Education Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-04-09",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Essay required",
+        "Community service experience",
+        "Demonstrate financial need",
+        "Graduate students",
+        "International students welcome"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/7c739c4b",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "3eecac88-01a5-418d-83bf-c352cf5866cb",
+      "title": "Achievement in Education Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-28",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Part-time students eligible",
+        "International students welcome",
+        "Letters of recommendation required",
+        "First-generation college students",
+        "Full-time enrollment"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/d7c4cda0",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "fac0b675-88cf-4de2-a89a-a0954f09a387",
+      "title": "Future in Business Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-03-08",
+      "eligibility": [
+        "Full-time enrollment",
+        "Essay required",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/68f04665",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "3f5373ae-cf6d-45a7-a64d-26f5d421ead6",
+      "title": "Innovation in Engineering Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-21",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Undergraduate students",
+        "Demonstrate financial need",
+        "First-generation college students",
+        "Part-time students eligible",
+        "Letters of recommendation required"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/4ca714a6",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "09790c3d-7b14-45dd-882b-19e63614f110",
+      "title": "Innovation in Healthcare Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-08",
+      "eligibility": [
+        "Essay required",
+        "Community service experience",
+        "Letters of recommendation required"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/e0418e31",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing engineering with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.162002"
+    },
+    {
+      "id": "be181816-6551-49d4-a56d-9f048372412a",
+      "title": "Innovation in Technology Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-03-07",
+      "eligibility": [
+        "US Citizens",
+        "Community service experience",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/31ee982a",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "df4f3701-4554-4ffd-9d34-50d07d2840a3",
+      "title": "Achievement in Business Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-02-07",
+      "eligibility": [
+        "First-generation college students",
+        "US Citizens",
+        "Undergraduate students",
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/a9132b7a",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "5d949bf2-b351-489b-89bf-a451594876d9",
+      "title": "Excellence in Technology Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-03-10",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "US Citizens",
+        "Letters of recommendation required",
+        "Community service experience"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/faa057f4",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "f0a6199c-3a24-4ab4-a97a-1fa790aaaef9",
+      "title": "Achievement in Healthcare Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-02-02",
+      "eligibility": [
+        "First-generation college students",
+        "International students welcome",
+        "Part-time students eligible",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/f545720a",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "1532580d-27b8-44e3-bace-53fcbd9a3a4c",
+      "title": "Leadership in Technology Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-04-12",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Essay required",
+        "Letters of recommendation required",
+        "Graduate students",
+        "First-generation college students"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/3bb0da9a",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "7dcd7394-91a9-4a45-996c-ab2679d923ad",
+      "title": "Achievement in Healthcare Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-03-27",
+      "eligibility": [
+        "Letters of recommendation required",
+        "US Citizens",
+        "GPA 3.0 or higher",
+        "Undergraduate students",
+        "Demonstrate financial need"
+      ],
+      "category": "Healthcare",
+      "url": "https://bold.org/scholarships/6c9d372c",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "9ab67a7a-b1ed-424c-b2d4-8bd789807d9d",
+      "title": "Excellence in Engineering Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-02-18",
+      "eligibility": [
+        "Essay required",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "US Citizens",
+        "Part-time students eligible"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/d2571efa",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "809371a0-40da-4dd6-8aa0-59fe2bbd03ac",
+      "title": "Future in Technology Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-03-26",
+      "eligibility": [
+        "Letters of recommendation required",
+        "Essay required",
+        "Full-time enrollment",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/2966a166",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "cd8681bc-a80d-48fc-94d5-9936c4edd36b",
+      "title": "Achievement in Engineering Scholarship",
+      "amount": "$500",
+      "deadline": "2026-02-13",
+      "eligibility": [
+        "Essay required",
+        "Part-time students eligible",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/efe5fe3d",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing engineering with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "792ef830-fb4c-4fb3-a0c3-99909b130d5f",
+      "title": "Excellence in Technology Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-09",
+      "eligibility": [
+        "First-generation college students",
+        "Graduate students",
+        "US Citizens",
+        "Part-time students eligible",
+        "Demonstrate financial need"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/757840e7",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "1846223d-e72c-417e-a754-a33996cd6131",
+      "title": "Leadership in Healthcare Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-04-02",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher",
+        "Letters of recommendation required"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/3900485a",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "f6797023-05aa-4b20-92fa-b92ad5207216",
+      "title": "Future in Education Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-29",
+      "eligibility": [
+        "Letters of recommendation required",
+        "Demonstrate financial need",
+        "Undergraduate students",
+        "GPA 3.0 or higher",
+        "US Citizens",
+        "International students welcome"
+      ],
+      "category": "Healthcare",
+      "url": "https://bold.org/scholarships/1b7ba104",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "dcde970a-966a-4aec-9a7b-a138718d5c76",
+      "title": "Achievement in Healthcare Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-04-23",
+      "eligibility": [
+        "Community service experience",
+        "Part-time students eligible",
+        "Graduate students"
+      ],
+      "category": "Healthcare",
+      "url": "https://bold.org/scholarships/f5852cef",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "f0458efe-6c69-4501-b9ab-fa00f44e826b",
+      "title": "Achievement in Technology Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-03-11",
+      "eligibility": [
+        "Graduate students",
+        "GPA 3.0 or higher",
+        "Essay required",
+        "Letters of recommendation required"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/f1709c83",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "9f710fb3-c979-401f-a40a-dcc1b489dbf9",
+      "title": "Achievement in Engineering Scholarship",
+      "amount": "$500",
+      "deadline": "2026-04-19",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Part-time students eligible",
+        "Undergraduate students",
+        "Full-time enrollment",
+        "GPA 3.0 or higher",
+        "Demonstrate financial need"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/6da373fa",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "80df9101-05d1-418a-bca4-f576309bd42a",
+      "title": "Leadership in Engineering Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-04-07",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher",
+        "Undergraduate students",
+        "Part-time students eligible"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/3d5924c1",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing engineering with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "e9d9b460-2d83-40be-86cf-f2d9e02a27d4",
+      "title": "Innovation in Technology Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-10",
+      "eligibility": [
+        "Undergraduate students",
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "Part-time students eligible"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/0a9d2e37",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "ca3f4aa9-1cfc-48f6-8f2f-214e130ae4fc",
+      "title": "Leadership in Education Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-03-14",
+      "eligibility": [
+        "Undergraduate students",
+        "Demonstrate financial need",
+        "International students welcome",
+        "Essay required"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/299bd001",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.163055"
+    },
+    {
+      "id": "6c7afd0c-1ca1-4edb-a6db-d38815e8518d",
+      "title": "Leadership in Education Scholarship",
+      "amount": "$500",
+      "deadline": "2026-03-05",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "Part-time students eligible"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/83da5f29",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "13b53703-58fa-4393-b066-629edc0cc55a",
+      "title": "Achievement in Business Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-04-12",
+      "eligibility": [
+        "US Citizens",
+        "GPA 3.0 or higher",
+        "GPA 3.5 or higher",
+        "Letters of recommendation required",
+        "International students welcome",
+        "First-generation college students"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/044c82a5",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing engineering with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "f56e57bb-23d8-4404-b8f0-f912ced4607c",
+      "title": "Innovation in Healthcare Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-01-30",
+      "eligibility": [
+        "International students welcome",
+        "Full-time enrollment",
+        "Graduate students",
+        "GPA 3.0 or higher",
+        "Undergraduate students",
+        "US Citizens"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/56ea65de",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "e6d184da-ca61-4350-8cf2-3ca16cd31fc3",
+      "title": "Leadership in Engineering Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-03",
+      "eligibility": [
+        "Essay required",
+        "Letters of recommendation required",
+        "Community service experience",
+        "International students welcome"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/bb45a72e",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "3031817c-90da-421a-a049-ec267912e6d8",
+      "title": "Future in Healthcare Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-02-11",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Community service experience",
+        "International students welcome",
+        "Essay required"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/0337d8f4",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "69ff7ea0-e84a-4e3c-aadc-3bd767de4388",
+      "title": "Excellence in Education Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-02-21",
+      "eligibility": [
+        "International students welcome",
+        "Letters of recommendation required",
+        "Community service experience",
+        "GPA 3.5 or higher",
+        "Graduate students",
+        "Undergraduate students"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/1ad24575",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "529b56f7-ed83-4ece-9e1a-59be40344b63",
+      "title": "Excellence in Healthcare Scholarship",
+      "amount": "$500",
+      "deadline": "2026-02-24",
+      "eligibility": [
+        "International students welcome",
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher",
+        "Letters of recommendation required",
+        "Part-time students eligible"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/d625adb3",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "c3d48045-b06c-40ba-87ee-83b85b913787",
+      "title": "Achievement in Education Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-03-28",
+      "eligibility": [
+        "Full-time enrollment",
+        "First-generation college students",
+        "Essay required"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/c9aab633",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "a664183d-78b9-46f3-95b3-0eb33b3faba5",
+      "title": "Excellence in Business Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-03-13",
+      "eligibility": [
+        "Demonstrate financial need",
+        "First-generation college students",
+        "Full-time enrollment",
+        "Undergraduate students",
+        "International students welcome",
+        "Graduate students"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/8a9bf015",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing engineering with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "360d831d-ca07-47fb-a96e-5ed6495a1f1f",
+      "title": "Excellence in Business Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-03-12",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Community service experience",
+        "Demonstrate financial need",
+        "Full-time enrollment",
+        "Part-time students eligible",
+        "Letters of recommendation required"
+      ],
+      "category": "Healthcare",
+      "url": "https://bold.org/scholarships/46dde479",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "3b08169d-7e7a-46a8-8087-6d4115ecae8d",
+      "title": "Achievement in Education Scholarship",
+      "amount": "$500",
+      "deadline": "2026-02-27",
+      "eligibility": [
+        "Community service experience",
+        "Letters of recommendation required",
+        "US Citizens",
+        "Demonstrate financial need"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/97a4e649",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "70bf6be1-9df5-4c49-8a3e-1ffd14ba26b9",
+      "title": "Future in Technology Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-03-19",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Undergraduate students",
+        "GPA 3.0 or higher",
+        "Letters of recommendation required"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/2f891274",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing engineering with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "85861876-2864-40d1-bab3-49d8f5175a45",
+      "title": "Future in Education Scholarship",
+      "amount": "$500",
+      "deadline": "2026-02-26",
+      "eligibility": [
+        "Essay required",
+        "Graduate students",
+        "Part-time students eligible",
+        "Demonstrate financial need",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/23422c25",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "54e946d3-9998-4c51-b70b-ec24d1e4ce13",
+      "title": "Excellence in Engineering Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-04-10",
+      "eligibility": [
+        "Graduate students",
+        "Community service experience",
+        "Part-time students eligible",
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/e5773cd6",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing education with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "0c0d0c04-f2c7-4ace-b21c-17e90c9a5ca2",
+      "title": "Excellence in Healthcare Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-04-05",
+      "eligibility": [
+        "Full-time enrollment",
+        "GPA 3.0 or higher",
+        "Undergraduate students",
+        "Essay required",
+        "US Citizens",
+        "International students welcome"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/a450e500",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "ab4cb4b8-cf94-4f59-84ac-6922e0039168",
+      "title": "Future in Engineering Scholarship",
+      "amount": "$2,500",
+      "deadline": "2026-03-02",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher",
+        "Undergraduate students"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/7f38c112",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "097536e0-7cf1-49f4-984e-e60f9bba676a",
+      "title": "Achievement in Business Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-04-10",
+      "eligibility": [
+        "Graduate students",
+        "GPA 3.5 or higher",
+        "International students welcome",
+        "First-generation college students",
+        "Community service experience"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/271ca7bb",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing engineering with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "b9d6c47a-a781-41a5-87c3-f7636ed16d67",
+      "title": "Innovation in Education Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-24",
+      "eligibility": [
+        "International students welcome",
+        "Full-time enrollment",
+        "GPA 3.0 or higher",
+        "Part-time students eligible",
+        "Graduate students",
+        "US Citizens"
+      ],
+      "category": "Education",
+      "url": "https://bold.org/scholarships/a97c8eaa",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.164055"
+    },
+    {
+      "id": "78947542-21ee-4ab7-bce5-92825c11e1cd",
+      "title": "Innovation in Healthcare Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-04-17",
+      "eligibility": [
+        "US Citizens",
+        "International students welcome",
+        "Undergraduate students"
+      ],
+      "category": "Healthcare",
+      "url": "https://bold.org/scholarships/ed818456",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.165058"
+    },
+    {
+      "id": "f94ab5d6-0cae-4e5e-a1f7-355f0bf09fdc",
+      "title": "Future in Business Scholarship",
+      "amount": "$1,000",
+      "deadline": "2026-03-28",
+      "eligibility": [
+        "International students welcome",
+        "First-generation college students",
+        "Letters of recommendation required",
+        "Part-time students eligible",
+        "Full-time enrollment"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/006ed2ba",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.165058"
+    },
+    {
+      "id": "19e97eaa-a816-4bb9-bfb2-2cc2df064edf",
+      "title": "Innovation in Education Scholarship",
+      "amount": "$500",
+      "deadline": "2026-03-09",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "International students welcome",
+        "Letters of recommendation required",
+        "Undergraduate students"
+      ],
+      "category": "Business",
+      "url": "https://bold.org/scholarships/c0328e3c",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing technology with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.165058"
+    },
+    {
+      "id": "02e37182-9bca-4a8f-96cd-e4d0bfa3c011",
+      "title": "Innovation in Engineering Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-03-13",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "Essay required",
+        "International students welcome"
+      ],
+      "category": "Technology",
+      "url": "https://bold.org/scholarships/828204de",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing business with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.165058"
+    },
+    {
+      "id": "a6d547ba-a62e-40d9-a373-055b995f65d4",
+      "title": "Achievement in Healthcare Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-03-17",
+      "eligibility": [
+        "Undergraduate students",
+        "GPA 3.0 or higher",
+        "Essay required",
+        "International students welcome",
+        "US Citizens"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/4b681489",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.165058"
+    },
+    {
+      "id": "48456e57-4837-4dc1-b19a-dda78c7cabc4",
+      "title": "Achievement in Technology Scholarship",
+      "amount": "$10,000",
+      "deadline": "2026-02-09",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Full-time enrollment",
+        "Graduate students"
+      ],
+      "category": "Engineering",
+      "url": "https://bold.org/scholarships/ce10ffff",
+      "source": "Bold.org",
+      "description": "Scholarship for students pursuing healthcare with demonstrated excellence and commitment to their field.",
+      "createdAt": "2026-01-23T17:12:18.165058"
+    },
+    {
+      "id": "f1b6d731-5602-4baa-93bc-70e6ac950930",
+      "title": "Distinguished Community Service Award",
+      "amount": "$1,000",
+      "deadline": "2026-02-23",
+      "eligibility": [
+        "International students welcome",
+        "US Citizens",
+        "Letters of recommendation required",
+        "Part-time students eligible",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Women in Tech",
+      "url": "https://scholarships.com/scholarship/ffd269b7",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.165827"
+    },
+    {
+      "id": "0365aca5-9371-405d-ae0d-2ee18cab87c3",
+      "title": "Outstanding STEM Award",
+      "amount": "$15,000",
+      "deadline": "2026-04-14",
+      "eligibility": [
+        "Essay required",
+        "GPA 3.5 or higher",
+        "First-generation college students"
+      ],
+      "category": "Community Service",
+      "url": "https://scholarships.com/scholarship/e707176c",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.165827"
+    },
+    {
+      "id": "214e1c30-8cd8-4dc9-b5e8-c09be7ba66fa",
+      "title": "Outstanding Community Service Award",
+      "amount": "$7,500",
+      "deadline": "2026-04-12",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Demonstrate financial need",
+        "Letters of recommendation required",
+        "Full-time enrollment",
+        "International students welcome"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/da60d156",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.165827"
+    },
+    {
+      "id": "b2bc01b5-4447-4311-9db7-ad7f8961aa5f",
+      "title": "Emerging Women in Tech Award",
+      "amount": "$2,000",
+      "deadline": "2026-03-27",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Full-time enrollment",
+        "Undergraduate students",
+        "GPA 3.5 or higher",
+        "Essay required"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/6fe1c2d0",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.165827"
+    },
+    {
+      "id": "05f704ab-8bd2-4c69-bd9d-37c7a1f2b486",
+      "title": "Distinguished Women in Tech Award",
+      "amount": "$1,000",
+      "deadline": "2026-04-12",
+      "eligibility": [
+        "Essay required",
+        "Graduate students",
+        "Part-time students eligible",
+        "Community service experience",
+        "Undergraduate students",
+        "US Citizens"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/6d794b5a",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "14fff6a3-d459-4240-b4af-129539e37a53",
+      "title": "Exceptional Community Service Award",
+      "amount": "$1,000",
+      "deadline": "2026-02-27",
+      "eligibility": [
+        "Undergraduate students",
+        "International students welcome",
+        "Essay required",
+        "GPA 3.5 or higher",
+        "US Citizens"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/7e63689a",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "297d4293-b53d-4a92-862d-7dbbe89d9339",
+      "title": "Outstanding STEM Award",
+      "amount": "$15,000",
+      "deadline": "2026-03-09",
+      "eligibility": [
+        "Undergraduate students",
+        "First-generation college students",
+        "Community service experience"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/2f83959c",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "b898cd80-faf6-438b-ab87-bcab2d3d941e",
+      "title": "Rising Community Service Award",
+      "amount": "$15,000",
+      "deadline": "2026-03-24",
+      "eligibility": [
+        "Graduate students",
+        "Essay required",
+        "International students welcome"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/b959e828",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in women in tech for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "433fc0a1-2424-4b0c-a46a-868733e3d16d",
+      "title": "Rising STEM Award",
+      "amount": "$3,500",
+      "deadline": "2026-03-08",
+      "eligibility": [
+        "Letters of recommendation required",
+        "International students welcome",
+        "Community service experience",
+        "Demonstrate financial need"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/b2289e9a",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "f65435dd-132d-462c-9b06-d19594eadf41",
+      "title": "Rising Community Service Award",
+      "amount": "$15,000",
+      "deadline": "2026-04-16",
+      "eligibility": [
+        "US Citizens",
+        "Demonstrate financial need",
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "Letters of recommendation required",
+        "Community service experience"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/499d4b25",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "9ff73e1c-c1b6-4ea2-bb53-1e956105e128",
+      "title": "Distinguished Sports Award",
+      "amount": "$3,500",
+      "deadline": "2026-02-20",
+      "eligibility": [
+        "Undergraduate students",
+        "GPA 3.0 or higher",
+        "Demonstrate financial need",
+        "GPA 3.5 or higher"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/32e3f78c",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "682dec4c-20f9-4c6e-a4a7-189e256d059b",
+      "title": "Distinguished Sports Award",
+      "amount": "$7,500",
+      "deadline": "2026-04-28",
+      "eligibility": [
+        "First-generation college students",
+        "Community service experience",
+        "Letters of recommendation required",
+        "Full-time enrollment",
+        "Demonstrate financial need"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/47bf3222",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "9a9a7daf-37a8-4bb2-b571-2007474c2a59",
+      "title": "Outstanding Sports Award",
+      "amount": "$2,000",
+      "deadline": "2026-05-17",
+      "eligibility": [
+        "International students welcome",
+        "Letters of recommendation required",
+        "First-generation college students",
+        "Undergraduate students",
+        "Essay required",
+        "Full-time enrollment"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/0ba5242e",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "191f3b0a-2acc-4f89-a3a6-cd2cb1c7c35e",
+      "title": "Rising Women in Tech Award",
+      "amount": "$3,500",
+      "deadline": "2026-02-08",
+      "eligibility": [
+        "Full-time enrollment",
+        "Graduate students",
+        "First-generation college students",
+        "Demonstrate financial need",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Community Service",
+      "url": "https://scholarships.com/scholarship/9dd7117c",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "a086315f-00d9-4d80-a0b4-7fa6e989e98f",
+      "title": "Distinguished Arts Award",
+      "amount": "$2,000",
+      "deadline": "2026-02-28",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Undergraduate students",
+        "Essay required",
+        "Letters of recommendation required",
+        "Community service experience",
+        "International students welcome"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/921abf04",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "de64555f-645f-4b02-b05b-1fa1f2917ea1",
+      "title": "Distinguished Sports Award",
+      "amount": "$7,500",
+      "deadline": "2026-03-13",
+      "eligibility": [
+        "US Citizens",
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "GPA 3.0 or higher"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/2d378494",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "8c3e1246-45e5-4bf5-8fa2-2098858e6679",
+      "title": "Distinguished Sports Award",
+      "amount": "$1,000",
+      "deadline": "2026-02-26",
+      "eligibility": [
+        "Graduate students",
+        "Full-time enrollment",
+        "Undergraduate students",
+        "International students welcome",
+        "Letters of recommendation required"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/5aaa6455",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "b9c4711b-d6c3-46e0-bfff-3325c0e4f662",
+      "title": "Rising STEM Award",
+      "amount": "$3,500",
+      "deadline": "2026-04-28",
+      "eligibility": [
+        "Community service experience",
+        "US Citizens",
+        "First-generation college students",
+        "Essay required"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/0c7f48f4",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "72552fe5-797c-45f8-a0c0-0eeaa80923da",
+      "title": "Rising Sports Award",
+      "amount": "$3,500",
+      "deadline": "2026-03-17",
+      "eligibility": [
+        "First-generation college students",
+        "Community service experience",
+        "Essay required"
+      ],
+      "category": "Community Service",
+      "url": "https://scholarships.com/scholarship/4407d344",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "b45a17ca-6c8d-46c0-aa12-5832fba1c408",
+      "title": "Rising Women in Tech Award",
+      "amount": "$1,000",
+      "deadline": "2026-02-28",
+      "eligibility": [
+        "Essay required",
+        "Graduate students",
+        "Undergraduate students"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/57336a5d",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "5e2ac320-d730-4681-a314-2bf07a404ff5",
+      "title": "Emerging STEM Award",
+      "amount": "$15,000",
+      "deadline": "2026-03-06",
+      "eligibility": [
+        "Part-time students eligible",
+        "First-generation college students",
+        "US Citizens",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/6d2cec5d",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "cb5fb952-3bd2-431e-8d91-cf74c4f148d6",
+      "title": "Outstanding STEM Award",
+      "amount": "$3,500",
+      "deadline": "2026-02-09",
+      "eligibility": [
+        "Undergraduate students",
+        "Demonstrate financial need",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "Graduate students"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/04cb420e",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "c08391f1-9aa3-4f2a-b3e7-0fc340ff4b9f",
+      "title": "Exceptional Community Service Award",
+      "amount": "$2,000",
+      "deadline": "2026-03-25",
+      "eligibility": [
+        "Letters of recommendation required",
+        "US Citizens",
+        "First-generation college students",
+        "Essay required"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/1d86050c",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.166853"
+    },
+    {
+      "id": "ee4ad4df-928d-476a-ba88-20d41809e18e",
+      "title": "Outstanding Women in Tech Award",
+      "amount": "$1,000",
+      "deadline": "2026-04-18",
+      "eligibility": [
+        "Community service experience",
+        "Letters of recommendation required",
+        "GPA 3.0 or higher",
+        "International students welcome",
+        "First-generation college students"
+      ],
+      "category": "Women in Tech",
+      "url": "https://scholarships.com/scholarship/5a1c1eb4",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "5438a2bb-ccac-4abc-b164-f69c6153b100",
+      "title": "Exceptional Community Service Award",
+      "amount": "$1,000",
+      "deadline": "2026-03-13",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Community service experience",
+        "First-generation college students"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/d4dfa321",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "f90ad735-f3d0-4115-ac8f-8f32be60cb64",
+      "title": "Rising STEM Award",
+      "amount": "$3,500",
+      "deadline": "2026-04-04",
+      "eligibility": [
+        "Part-time students eligible",
+        "International students welcome",
+        "Demonstrate financial need"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/90580e18",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "6666e8e0-7f27-4a56-9c35-f26ad25ba52d",
+      "title": "Emerging Sports Award",
+      "amount": "$2,000",
+      "deadline": "2026-04-04",
+      "eligibility": [
+        "Part-time students eligible",
+        "GPA 3.5 or higher",
+        "Graduate students",
+        "GPA 3.0 or higher"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/6ece1667",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in sports for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "16c98257-891d-47b5-9305-8a9ecbee65a9",
+      "title": "Exceptional Community Service Award",
+      "amount": "$3,500",
+      "deadline": "2026-03-20",
+      "eligibility": [
+        "US Citizens",
+        "Demonstrate financial need",
+        "GPA 3.0 or higher",
+        "Essay required",
+        "GPA 3.5 or higher"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/f3abbe4b",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "92f88a1c-47d6-4020-906b-8a7fc676cb56",
+      "title": "Outstanding STEM Award",
+      "amount": "$3,500",
+      "deadline": "2026-04-02",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "First-generation college students",
+        "Part-time students eligible",
+        "Graduate students"
+      ],
+      "category": "Women in Tech",
+      "url": "https://scholarships.com/scholarship/14f714a1",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "96f6436b-6406-4fff-82c1-6b4bad7a7fe3",
+      "title": "Rising STEM Award",
+      "amount": "$2,000",
+      "deadline": "2026-02-05",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher",
+        "First-generation college students",
+        "Full-time enrollment",
+        "Letters of recommendation required"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/c2ae6902",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in women in tech for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "8fd0d85e-d316-42b9-acc8-68a8ffc5e8ba",
+      "title": "Exceptional STEM Award",
+      "amount": "$1,000",
+      "deadline": "2026-04-09",
+      "eligibility": [
+        "Part-time students eligible",
+        "International students welcome",
+        "GPA 3.5 or higher",
+        "Community service experience"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/430e7852",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "600b0ed1-4c89-452a-a1f8-bb3b89fdbb19",
+      "title": "Distinguished Community Service Award",
+      "amount": "$15,000",
+      "deadline": "2026-04-11",
+      "eligibility": [
+        "Essay required",
+        "Part-time students eligible",
+        "Full-time enrollment",
+        "Letters of recommendation required"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/62e83860",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "355741d1-d2fa-48a7-a461-fb8cb3bf5e40",
+      "title": "Distinguished Community Service Award",
+      "amount": "$1,000",
+      "deadline": "2026-02-08",
+      "eligibility": [
+        "Letters of recommendation required",
+        "Demonstrate financial need",
+        "International students welcome",
+        "Part-time students eligible",
+        "Undergraduate students"
+      ],
+      "category": "STEM",
+      "url": "https://scholarships.com/scholarship/7397e40e",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "a0f6cf37-2786-442c-a142-e7c132c29760",
+      "title": "Exceptional STEM Award",
+      "amount": "$1,000",
+      "deadline": "2026-04-09",
+      "eligibility": [
+        "International students welcome",
+        "Community service experience",
+        "Demonstrate financial need",
+        "Part-time students eligible",
+        "Full-time enrollment"
+      ],
+      "category": "Arts",
+      "url": "https://scholarships.com/scholarship/ba57f177",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in community service for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "ef8d4c2a-33f4-4622-92cc-8e423c731c06",
+      "title": "Rising Women in Tech Award",
+      "amount": "$7,500",
+      "deadline": "2026-04-18",
+      "eligibility": [
+        "Letters of recommendation required",
+        "Demonstrate financial need",
+        "GPA 3.0 or higher",
+        "US Citizens",
+        "Graduate students",
+        "Essay required"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/51f99e05",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "4aec698d-bb1e-4515-bca8-5d25f2d46219",
+      "title": "Distinguished STEM Award",
+      "amount": "$1,000",
+      "deadline": "2026-04-17",
+      "eligibility": [
+        "First-generation college students",
+        "Part-time students eligible",
+        "International students welcome"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/6108a2eb",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "afb48b7d-0814-4219-bdd9-4f151c97bb2b",
+      "title": "Outstanding STEM Award",
+      "amount": "$7,500",
+      "deadline": "2026-02-12",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Full-time enrollment",
+        "Undergraduate students",
+        "Letters of recommendation required",
+        "Part-time students eligible",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/73e1e30f",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in women in tech for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "ae0173a1-6e8a-4996-b38f-0b24690adbb0",
+      "title": "Rising Arts Award",
+      "amount": "$2,000",
+      "deadline": "2026-03-26",
+      "eligibility": [
+        "First-generation college students",
+        "US Citizens",
+        "Part-time students eligible",
+        "Graduate students",
+        "GPA 3.0 or higher",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Women in Tech",
+      "url": "https://scholarships.com/scholarship/b9237717",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in arts for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "73e1e9bc-f1ca-46ca-b4f8-5c9f6e178808",
+      "title": "Distinguished Community Service Award",
+      "amount": "$2,000",
+      "deadline": "2026-03-12",
+      "eligibility": [
+        "Part-time students eligible",
+        "First-generation college students",
+        "Graduate students",
+        "International students welcome"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/3ebf165e",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in women in tech for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "13f68cfd-71a1-460a-b0eb-5ee3c0589e93",
+      "title": "Outstanding Sports Award",
+      "amount": "$3,500",
+      "deadline": "2026-05-02",
+      "eligibility": [
+        "Demonstrate financial need",
+        "International students welcome",
+        "First-generation college students",
+        "Essay required"
+      ],
+      "category": "Sports",
+      "url": "https://scholarships.com/scholarship/78851f8e",
+      "source": "Scholarships.com",
+      "description": "Award recognizing outstanding achievement in stem for undergraduate students.",
+      "createdAt": "2026-01-23T17:12:19.167895"
+    },
+    {
+      "id": "72f4d6b0-4fb4-4e50-9394-bdfc1a6f1f3d",
+      "title": "Business Opportunity Grant",
+      "amount": "$1,500",
+      "deadline": "2026-02-09",
+      "eligibility": [
+        "International students welcome",
+        "Letters of recommendation required",
+        "Community service experience",
+        "First-generation college students",
+        "Graduate students"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/74ae647e",
+      "source": "Fastweb",
+      "description": "Supporting business students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.170202"
+    },
+    {
+      "id": "aed0140c-5738-4ae6-93d7-0cc4942a862e",
+      "title": "Psychology Merit Grant",
+      "amount": "$12,000",
+      "deadline": "2026-03-21",
+      "eligibility": [
+        "Part-time students eligible",
+        "GPA 3.5 or higher",
+        "Community service experience",
+        "Graduate students",
+        "Demonstrate financial need",
+        "First-generation college students"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/18ad141f",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.170202"
+    },
+    {
+      "id": "008c468a-67cb-4441-8845-8322b4a41c14",
+      "title": "Environmental Science Opportunity Grant",
+      "amount": "$12,000",
+      "deadline": "2026-02-26",
+      "eligibility": [
+        "US Citizens",
+        "International students welcome",
+        "Essay required",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Environmental Science",
+      "url": "https://fastweb.com/scholarships/8b67c178",
+      "source": "Fastweb",
+      "description": "Supporting nursing students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.170202"
+    },
+    {
+      "id": "ee6ef970-4a71-4739-98ad-236847d90081",
+      "title": "Nursing Opportunity Grant",
+      "amount": "$1,500",
+      "deadline": "2026-02-17",
+      "eligibility": [
+        "International students welcome",
+        "Graduate students",
+        "Essay required",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/5ee6b5bf",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.170202"
+    },
+    {
+      "id": "ea949b0d-29a1-47d8-9b11-24fcbb4ea4a6",
+      "title": "Environmental Science Excellence Grant",
+      "amount": "$1,500",
+      "deadline": "2026-03-06",
+      "eligibility": [
+        "Undergraduate students",
+        "Essay required",
+        "First-generation college students",
+        "Demonstrate financial need",
+        "International students welcome",
+        "Community service experience"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/b2ad51bf",
+      "source": "Fastweb",
+      "description": "Supporting psychology students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.171190"
+    },
+    {
+      "id": "b2344787-a108-48b4-9609-bcaa4580362d",
+      "title": "Psychology Excellence Grant",
+      "amount": "$500",
+      "deadline": "2026-03-09",
+      "eligibility": [
+        "US Citizens",
+        "Part-time students eligible",
+        "First-generation college students"
+      ],
+      "category": "Computer Science",
+      "url": "https://fastweb.com/scholarships/03df6ae9",
+      "source": "Fastweb",
+      "description": "Supporting environmental science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.171190"
+    },
+    {
+      "id": "95b2d71c-a904-46df-b0d1-317cd69ccf91",
+      "title": "Nursing Opportunity Grant",
+      "amount": "$1,500",
+      "deadline": "2026-04-27",
+      "eligibility": [
+        "Part-time students eligible",
+        "US Citizens",
+        "Full-time enrollment",
+        "Undergraduate students",
+        "Graduate students"
+      ],
+      "category": "Computer Science",
+      "url": "https://fastweb.com/scholarships/e0e01c06",
+      "source": "Fastweb",
+      "description": "Supporting nursing students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.171190"
+    },
+    {
+      "id": "838611db-7423-48aa-856b-4f30fc109ca6",
+      "title": "Psychology Excellence Grant",
+      "amount": "$6,000",
+      "deadline": "2026-02-17",
+      "eligibility": [
+        "First-generation college students",
+        "Demonstrate financial need",
+        "Graduate students",
+        "Essay required"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/e8c6ea8c",
+      "source": "Fastweb",
+      "description": "Supporting environmental science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.171190"
+    },
+    {
+      "id": "50da1247-c50c-482e-b706-0103a169f644",
+      "title": "Computer Science Achievement Grant",
+      "amount": "$6,000",
+      "deadline": "2026-04-14",
+      "eligibility": [
+        "Letters of recommendation required",
+        "First-generation college students",
+        "Part-time students eligible"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/c3ce6928",
+      "source": "Fastweb",
+      "description": "Supporting nursing students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.171190"
+    },
+    {
+      "id": "20e328d7-bd7c-43bf-89ae-6de3b5ce0e29",
+      "title": "Psychology Opportunity Grant",
+      "amount": "$4,000",
+      "deadline": "2026-04-12",
+      "eligibility": [
+        "US Citizens",
+        "Essay required",
+        "First-generation college students"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/c45231d2",
+      "source": "Fastweb",
+      "description": "Supporting environmental science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.171190"
+    },
+    {
+      "id": "aec26760-8e89-41d6-b224-9a95b292798b",
+      "title": "Environmental Science Excellence Grant",
+      "amount": "$500",
+      "deadline": "2026-03-13",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Undergraduate students",
+        "Graduate students",
+        "Essay required",
+        "US Citizens"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/db4b4c02",
+      "source": "Fastweb",
+      "description": "Supporting business students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "a6fad7d8-b771-486a-a0c4-6bee4b9551f8",
+      "title": "Business Achievement Grant",
+      "amount": "$500",
+      "deadline": "2026-03-19",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Demonstrate financial need",
+        "Graduate students",
+        "Community service experience",
+        "First-generation college students"
+      ],
+      "category": "Computer Science",
+      "url": "https://fastweb.com/scholarships/01504889",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "c92d43a7-b451-4e2a-a627-7f3400843378",
+      "title": "Nursing Excellence Grant",
+      "amount": "$1,500",
+      "deadline": "2026-03-16",
+      "eligibility": [
+        "First-generation college students",
+        "GPA 3.0 or higher",
+        "Letters of recommendation required",
+        "International students welcome",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/bc170aea",
+      "source": "Fastweb",
+      "description": "Supporting nursing students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "2a349ed7-09fa-421d-af75-d660f8f8ed34",
+      "title": "Environmental Science Opportunity Grant",
+      "amount": "$4,000",
+      "deadline": "2026-03-08",
+      "eligibility": [
+        "Community service experience",
+        "Demonstrate financial need",
+        "International students welcome",
+        "Letters of recommendation required"
+      ],
+      "category": "Environmental Science",
+      "url": "https://fastweb.com/scholarships/1f2c9fd6",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "b8ed26d0-268b-484c-90d9-2e37b177b359",
+      "title": "Psychology Excellence Grant",
+      "amount": "$1,500",
+      "deadline": "2026-02-17",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Full-time enrollment",
+        "Undergraduate students"
+      ],
+      "category": "Computer Science",
+      "url": "https://fastweb.com/scholarships/255cf054",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "3436e210-42fc-44de-a655-c53c8e154e4f",
+      "title": "Nursing Achievement Grant",
+      "amount": "$4,000",
+      "deadline": "2026-02-06",
+      "eligibility": [
+        "Undergraduate students",
+        "Full-time enrollment",
+        "Letters of recommendation required",
+        "Part-time students eligible",
+        "Community service experience",
+        "US Citizens"
+      ],
+      "category": "Psychology",
+      "url": "https://fastweb.com/scholarships/9fb6afd6",
+      "source": "Fastweb",
+      "description": "Supporting psychology students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "9e22bc3c-8837-4e66-810a-6c81370b7aac",
+      "title": "Business Merit Grant",
+      "amount": "$1,500",
+      "deadline": "2026-03-28",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Community service experience",
+        "Full-time enrollment",
+        "Part-time students eligible",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/01fa6ebb",
+      "source": "Fastweb",
+      "description": "Supporting nursing students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "773bcf6f-53e4-43e9-8010-49a24f9028e8",
+      "title": "Business Excellence Grant",
+      "amount": "$500",
+      "deadline": "2026-03-01",
+      "eligibility": [
+        "International students welcome",
+        "Community service experience",
+        "Part-time students eligible",
+        "Letters of recommendation required",
+        "First-generation college students"
+      ],
+      "category": "Psychology",
+      "url": "https://fastweb.com/scholarships/6b758617",
+      "source": "Fastweb",
+      "description": "Supporting environmental science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "a1020c87-1187-4f1f-a9a7-0e92d3aaec4d",
+      "title": "Environmental Science Opportunity Grant",
+      "amount": "$6,000",
+      "deadline": "2026-03-01",
+      "eligibility": [
+        "First-generation college students",
+        "Demonstrate financial need",
+        "Undergraduate students",
+        "Graduate students",
+        "US Citizens"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/e86770fa",
+      "source": "Fastweb",
+      "description": "Supporting psychology students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.172244"
+    },
+    {
+      "id": "8e87b2da-988f-40aa-a232-925f12f25e88",
+      "title": "Nursing Opportunity Grant",
+      "amount": "$500",
+      "deadline": "2026-03-18",
+      "eligibility": [
+        "Letters of recommendation required",
+        "GPA 3.0 or higher",
+        "US Citizens",
+        "Part-time students eligible"
+      ],
+      "category": "Environmental Science",
+      "url": "https://fastweb.com/scholarships/9dee7c4f",
+      "source": "Fastweb",
+      "description": "Supporting psychology students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "b4833b29-f118-499d-a440-94c85d9e5e99",
+      "title": "Nursing Opportunity Grant",
+      "amount": "$12,000",
+      "deadline": "2026-02-17",
+      "eligibility": [
+        "Full-time enrollment",
+        "US Citizens",
+        "GPA 3.5 or higher",
+        "Community service experience",
+        "Part-time students eligible",
+        "Undergraduate students"
+      ],
+      "category": "Psychology",
+      "url": "https://fastweb.com/scholarships/4a7689a4",
+      "source": "Fastweb",
+      "description": "Supporting business students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "01ac5b45-4a2f-422b-97a2-7de909bcba3d",
+      "title": "Business Achievement Grant",
+      "amount": "$1,500",
+      "deadline": "2026-03-18",
+      "eligibility": [
+        "First-generation college students",
+        "International students welcome",
+        "Graduate students",
+        "Essay required",
+        "Community service experience"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/f6fdbe3b",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "665ab5aa-c6ed-4fd6-b4d3-e03ef3d55b2f",
+      "title": "Business Excellence Grant",
+      "amount": "$500",
+      "deadline": "2026-04-08",
+      "eligibility": [
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher",
+        "Full-time enrollment",
+        "Part-time students eligible"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/65a61fb2",
+      "source": "Fastweb",
+      "description": "Supporting business students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "b98654ab-e7a7-4fe1-99f5-4629ba376f1c",
+      "title": "Environmental Science Opportunity Grant",
+      "amount": "$12,000",
+      "deadline": "2026-03-29",
+      "eligibility": [
+        "Part-time students eligible",
+        "Letters of recommendation required",
+        "GPA 3.0 or higher",
+        "First-generation college students"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/526bd8b7",
+      "source": "Fastweb",
+      "description": "Supporting business students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "b93794d5-f57c-4452-bd98-6beb0c346334",
+      "title": "Nursing Achievement Grant",
+      "amount": "$12,000",
+      "deadline": "2026-02-28",
+      "eligibility": [
+        "Part-time students eligible",
+        "GPA 3.0 or higher",
+        "US Citizens",
+        "International students welcome",
+        "Demonstrate financial need"
+      ],
+      "category": "Environmental Science",
+      "url": "https://fastweb.com/scholarships/94e4a2e4",
+      "source": "Fastweb",
+      "description": "Supporting psychology students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "7e319910-d7b7-4788-86cc-2007cca43a4b",
+      "title": "Psychology Merit Grant",
+      "amount": "$12,000",
+      "deadline": "2026-03-01",
+      "eligibility": [
+        "International students welcome",
+        "Undergraduate students",
+        "Graduate students",
+        "Letters of recommendation required",
+        "Community service experience",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/d8980a76",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "eaa03d10-85b3-43e3-aabb-2412cf00b885",
+      "title": "Nursing Excellence Grant",
+      "amount": "$1,500",
+      "deadline": "2026-03-02",
+      "eligibility": [
+        "Undergraduate students",
+        "Demonstrate financial need",
+        "US Citizens"
+      ],
+      "category": "Environmental Science",
+      "url": "https://fastweb.com/scholarships/dccdb02d",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "ec9c586b-0cbf-4e75-8681-26e955dab493",
+      "title": "Psychology Achievement Grant",
+      "amount": "$500",
+      "deadline": "2026-04-23",
+      "eligibility": [
+        "First-generation college students",
+        "Essay required",
+        "International students welcome",
+        "Demonstrate financial need",
+        "Part-time students eligible"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/ed4d5851",
+      "source": "Fastweb",
+      "description": "Supporting environmental science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.173239"
+    },
+    {
+      "id": "13e77004-e005-4f6c-adcf-f0347390d340",
+      "title": "Environmental Science Excellence Grant",
+      "amount": "$1,500",
+      "deadline": "2026-03-24",
+      "eligibility": [
+        "Part-time students eligible",
+        "Full-time enrollment",
+        "Community service experience",
+        "First-generation college students",
+        "Graduate students"
+      ],
+      "category": "Psychology",
+      "url": "https://fastweb.com/scholarships/81e2a2df",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.174246"
+    },
+    {
+      "id": "7eee4cfb-a072-4b94-859a-d925661a849b",
+      "title": "Environmental Science Excellence Grant",
+      "amount": "$4,000",
+      "deadline": "2026-03-27",
+      "eligibility": [
+        "First-generation college students",
+        "US Citizens",
+        "Community service experience",
+        "Full-time enrollment",
+        "Letters of recommendation required",
+        "Essay required"
+      ],
+      "category": "Psychology",
+      "url": "https://fastweb.com/scholarships/d412615f",
+      "source": "Fastweb",
+      "description": "Supporting nursing students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.174246"
+    },
+    {
+      "id": "ceb8fa79-4739-4be9-9613-ba09531e7a67",
+      "title": "Environmental Science Opportunity Grant",
+      "amount": "$4,000",
+      "deadline": "2026-05-02",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Full-time enrollment",
+        "Community service experience",
+        "GPA 3.5 or higher",
+        "Letters of recommendation required",
+        "Part-time students eligible"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/75eca536",
+      "source": "Fastweb",
+      "description": "Supporting environmental science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.174246"
+    },
+    {
+      "id": "8154c162-0676-4a0e-9c42-6e8b0fd77f59",
+      "title": "Environmental Science Achievement Grant",
+      "amount": "$4,000",
+      "deadline": "2026-04-15",
+      "eligibility": [
+        "Graduate students",
+        "Demonstrate financial need",
+        "Undergraduate students",
+        "International students welcome",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Environmental Science",
+      "url": "https://fastweb.com/scholarships/3a87a3b7",
+      "source": "Fastweb",
+      "description": "Supporting environmental science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.174246"
+    },
+    {
+      "id": "f5f741d2-d6b9-4346-9966-92b8c6bcd36f",
+      "title": "Business Opportunity Grant",
+      "amount": "$12,000",
+      "deadline": "2026-03-25",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Graduate students",
+        "Community service experience",
+        "International students welcome"
+      ],
+      "category": "Nursing",
+      "url": "https://fastweb.com/scholarships/b36ad372",
+      "source": "Fastweb",
+      "description": "Supporting computer science students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.174246"
+    },
+    {
+      "id": "8ecba5e1-1875-4306-b8cd-e9b55571d665",
+      "title": "Psychology Achievement Grant",
+      "amount": "$1,500",
+      "deadline": "2026-03-26",
+      "eligibility": [
+        "Essay required",
+        "US Citizens",
+        "Demonstrate financial need",
+        "Undergraduate students",
+        "GPA 3.0 or higher",
+        "Part-time students eligible"
+      ],
+      "category": "Business",
+      "url": "https://fastweb.com/scholarships/219dc0aa",
+      "source": "Fastweb",
+      "description": "Supporting business students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.174246"
+    },
+    {
+      "id": "02591bf6-bc67-4979-9b26-03b9e794199d",
+      "title": "Computer Science Merit Grant",
+      "amount": "$12,000",
+      "deadline": "2026-04-01",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Community service experience",
+        "Undergraduate students",
+        "Graduate students"
+      ],
+      "category": "Computer Science",
+      "url": "https://fastweb.com/scholarships/a42d6db0",
+      "source": "Fastweb",
+      "description": "Supporting psychology students demonstrating academic excellence and leadership potential.",
+      "createdAt": "2026-01-23T17:12:20.174246"
+    },
+    {
+      "id": "9087e223-c3dd-428f-b356-e804057c8442",
+      "title": "Access First Generation Scholarship",
+      "amount": "$750",
+      "deadline": "2026-05-10",
+      "eligibility": [
+        "Graduate students",
+        "Essay required",
+        "GPA 3.0 or higher",
+        "Undergraduate students"
+      ],
+      "category": "General",
+      "url": "https://cappex.com/scholarships/2b443001",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.177201"
+    },
+    {
+      "id": "e50c8be6-e876-47c0-b143-ae46e7721b31",
+      "title": "Pathway Minority Students Scholarship",
+      "amount": "$8,000",
+      "deadline": "2026-04-21",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "Graduate students",
+        "Letters of recommendation required",
+        "Part-time students eligible",
+        "International students welcome"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/e88d47ca",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.177201"
+    },
+    {
+      "id": "b67f0a1f-9f96-4121-ba90-017f0c786b9a",
+      "title": "Opportunity First Generation Scholarship",
+      "amount": "$8,000",
+      "deadline": "2026-05-08",
+      "eligibility": [
+        "Full-time enrollment",
+        "Graduate students",
+        "Letters of recommendation required",
+        "Demonstrate financial need"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/dbbf16c8",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.177201"
+    },
+    {
+      "id": "3c6e8b8c-feea-4ae4-95d9-8c883796c99f",
+      "title": "Diversity First Generation Scholarship",
+      "amount": "$20,000",
+      "deadline": "2026-03-23",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Part-time students eligible",
+        "Full-time enrollment",
+        "GPA 3.0 or higher",
+        "Essay required"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/c2164765",
+      "source": "Cappex",
+      "description": "Providing financial assistance to minority students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.177201"
+    },
+    {
+      "id": "750ffa11-4e1f-45f2-8c28-207421b13f3d",
+      "title": "Pathway General Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-05-12",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "US Citizens",
+        "Demonstrate financial need",
+        "Full-time enrollment",
+        "First-generation college students",
+        "Community service experience"
+      ],
+      "category": "International Students",
+      "url": "https://cappex.com/scholarships/84474a33",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "4ab6da05-994a-4138-a78c-26fd8177d250",
+      "title": "Pathway International Students Scholarship",
+      "amount": "$750",
+      "deadline": "2026-04-27",
+      "eligibility": [
+        "Demonstrate financial need",
+        "GPA 3.5 or higher",
+        "Undergraduate students",
+        "First-generation college students",
+        "Letters of recommendation required",
+        "Part-time students eligible"
+      ],
+      "category": "International Students",
+      "url": "https://cappex.com/scholarships/0d9330d9",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "4d459a69-1f2c-49b5-8c60-ef4531335e06",
+      "title": "Access General Scholarship",
+      "amount": "$750",
+      "deadline": "2026-04-28",
+      "eligibility": [
+        "Graduate students",
+        "GPA 3.0 or higher",
+        "Full-time enrollment",
+        "Part-time students eligible"
+      ],
+      "category": "General",
+      "url": "https://cappex.com/scholarships/b73868b7",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "24268be4-81dc-4d9e-8a6c-2e8f00622f50",
+      "title": "Access Minority Students Scholarship",
+      "amount": "$2,000",
+      "deadline": "2026-02-13",
+      "eligibility": [
+        "Undergraduate students",
+        "Essay required",
+        "Part-time students eligible",
+        "GPA 3.0 or higher"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/9fba17ed",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "81534274-f597-42b9-9ba2-450999683bd0",
+      "title": "Bridge Minority Students Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-02-24",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "First-generation college students",
+        "International students welcome"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/5c8a7955",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "b575c40e-367b-4196-8039-e1b69d1d5b35",
+      "title": "Access International Students Scholarship",
+      "amount": "$8,000",
+      "deadline": "2026-05-13",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "International students welcome",
+        "Essay required"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/7d224251",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "e038f120-7893-4d20-aaec-d9c86607f9e9",
+      "title": "Bridge First Generation Scholarship",
+      "amount": "$8,000",
+      "deadline": "2026-03-24",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Community service experience",
+        "Full-time enrollment",
+        "First-generation college students"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/569f5aac",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "952d6379-f7cd-4708-aee0-b8ae3b6710b5",
+      "title": "Pathway General Scholarship",
+      "amount": "$750",
+      "deadline": "2026-03-19",
+      "eligibility": [
+        "Part-time students eligible",
+        "Demonstrate financial need",
+        "Graduate students"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/f70d30b4",
+      "source": "Cappex",
+      "description": "Providing financial assistance to minority students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "9b5f5b83-c5be-419e-9c99-c4988304dc10",
+      "title": "Bridge Minority Students Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-03-19",
+      "eligibility": [
+        "Undergraduate students",
+        "Full-time enrollment",
+        "Graduate students",
+        "First-generation college students",
+        "Essay required",
+        "US Citizens"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/8d50439b",
+      "source": "Cappex",
+      "description": "Providing financial assistance to minority students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "d853c7a4-09de-45de-ade4-159aa8278e8d",
+      "title": "Opportunity International Students Scholarship",
+      "amount": "$2,000",
+      "deadline": "2026-04-03",
+      "eligibility": [
+        "Graduate students",
+        "Full-time enrollment",
+        "Community service experience",
+        "Undergraduate students",
+        "US Citizens"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/a994d620",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.178208"
+    },
+    {
+      "id": "ee22ea74-0125-46e3-bde3-b6a056bcbc4f",
+      "title": "Bridge International Students Scholarship",
+      "amount": "$8,000",
+      "deadline": "2026-02-24",
+      "eligibility": [
+        "Undergraduate students",
+        "Community service experience",
+        "First-generation college students"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/9b2b2fa8",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "08cde648-f895-418c-82b5-3f3a795c8a68",
+      "title": "Bridge First Generation Scholarship",
+      "amount": "$750",
+      "deadline": "2026-04-25",
+      "eligibility": [
+        "Essay required",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "Full-time enrollment",
+        "US Citizens"
+      ],
+      "category": "General",
+      "url": "https://cappex.com/scholarships/78ec2b54",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "9234872a-2024-4fb0-821c-6077b4758e42",
+      "title": "Opportunity Minority Students Scholarship",
+      "amount": "$750",
+      "deadline": "2026-04-14",
+      "eligibility": [
+        "Graduate students",
+        "Essay required",
+        "US Citizens",
+        "Full-time enrollment"
+      ],
+      "category": "General",
+      "url": "https://cappex.com/scholarships/47375fb8",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "b18837be-d643-4b63-b2ee-93bdcda0e7ef",
+      "title": "Opportunity International Students Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-04-01",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher",
+        "International students welcome",
+        "First-generation college students",
+        "Full-time enrollment"
+      ],
+      "category": "General",
+      "url": "https://cappex.com/scholarships/a5cf5ab7",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "9e122a31-4ac8-400b-861a-c5e47bd4a00f",
+      "title": "Access General Scholarship",
+      "amount": "$8,000",
+      "deadline": "2026-03-01",
+      "eligibility": [
+        "Community service experience",
+        "Letters of recommendation required",
+        "First-generation college students",
+        "Graduate students",
+        "Full-time enrollment",
+        "US Citizens"
+      ],
+      "category": "International Students",
+      "url": "https://cappex.com/scholarships/a868f2ba",
+      "source": "Cappex",
+      "description": "Providing financial assistance to minority students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "e002a319-e637-430f-95a4-f6b488c396d6",
+      "title": "Opportunity First Generation Scholarship",
+      "amount": "$750",
+      "deadline": "2026-03-12",
+      "eligibility": [
+        "Part-time students eligible",
+        "Full-time enrollment",
+        "International students welcome",
+        "GPA 3.0 or higher",
+        "US Citizens"
+      ],
+      "category": "International Students",
+      "url": "https://cappex.com/scholarships/a2d55b4f",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "fe8edfa1-4517-4b60-8ab7-4c1c3b9a99b1",
+      "title": "Pathway Minority Students Scholarship",
+      "amount": "$20,000",
+      "deadline": "2026-03-16",
+      "eligibility": [
+        "Demonstrate financial need",
+        "GPA 3.0 or higher",
+        "US Citizens",
+        "First-generation college students",
+        "Letters of recommendation required"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/7e8d1fab",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "696bd431-6983-4b1d-a268-15a1ff133d9b",
+      "title": "Diversity General Scholarship",
+      "amount": "$750",
+      "deadline": "2026-04-08",
+      "eligibility": [
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "Demonstrate financial need",
+        "US Citizens",
+        "International students welcome",
+        "Graduate students"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/b8cc2acd",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "a218c248-e1dd-44d7-a6a3-bd8815318553",
+      "title": "Diversity First Generation Scholarship",
+      "amount": "$20,000",
+      "deadline": "2026-03-03",
+      "eligibility": [
+        "Full-time enrollment",
+        "Demonstrate financial need",
+        "GPA 3.0 or higher",
+        "Essay required",
+        "Letters of recommendation required",
+        "Part-time students eligible"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/906d3027",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "f002356e-3437-4ee3-82d9-6c6e90eef620",
+      "title": "Bridge International Students Scholarship",
+      "amount": "$20,000",
+      "deadline": "2026-04-08",
+      "eligibility": [
+        "Community service experience",
+        "US Citizens",
+        "Letters of recommendation required"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/e1618a39",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "437b2507-a83a-4b42-9b0f-f9d23eced5a3",
+      "title": "Access International Students Scholarship",
+      "amount": "$750",
+      "deadline": "2026-04-25",
+      "eligibility": [
+        "Full-time enrollment",
+        "Community service experience",
+        "Part-time students eligible",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "Demonstrate financial need"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/2f20a8d1",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.179208"
+    },
+    {
+      "id": "fc146657-1ef4-48db-953a-6812c68a0427",
+      "title": "Access General Scholarship",
+      "amount": "$5,000",
+      "deadline": "2026-04-12",
+      "eligibility": [
+        "International students welcome",
+        "Undergraduate students",
+        "Essay required",
+        "Part-time students eligible",
+        "First-generation college students"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/f01431ac",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.180205"
+    },
+    {
+      "id": "097aadb0-a135-4612-a692-db2915e26171",
+      "title": "Opportunity First Generation Scholarship",
+      "amount": "$8,000",
+      "deadline": "2026-02-23",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "Demonstrate financial need",
+        "Undergraduate students",
+        "First-generation college students",
+        "Part-time students eligible"
+      ],
+      "category": "International Students",
+      "url": "https://cappex.com/scholarships/0696d95f",
+      "source": "Cappex",
+      "description": "Providing financial assistance to first generation pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.180205"
+    },
+    {
+      "id": "fc0730d6-d185-4bd2-aa23-7468749595b6",
+      "title": "Bridge Minority Students Scholarship",
+      "amount": "$20,000",
+      "deadline": "2026-04-10",
+      "eligibility": [
+        "Graduate students",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "Demonstrate financial need"
+      ],
+      "category": "Minority Students",
+      "url": "https://cappex.com/scholarships/5c39abb0",
+      "source": "Cappex",
+      "description": "Providing financial assistance to general pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.180205"
+    },
+    {
+      "id": "6b553108-6778-4761-8b95-deadd2724af4",
+      "title": "Pathway Minority Students Scholarship",
+      "amount": "$20,000",
+      "deadline": "2026-02-12",
+      "eligibility": [
+        "Graduate students",
+        "Demonstrate financial need",
+        "Letters of recommendation required",
+        "Community service experience",
+        "First-generation college students",
+        "International students welcome"
+      ],
+      "category": "General",
+      "url": "https://cappex.com/scholarships/df9edacc",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.180205"
+    },
+    {
+      "id": "a3ec3778-bd2c-43cc-a47b-aba1312a241f",
+      "title": "Opportunity Minority Students Scholarship",
+      "amount": "$750",
+      "deadline": "2026-03-16",
+      "eligibility": [
+        "GPA 3.0 or higher",
+        "First-generation college students",
+        "Undergraduate students",
+        "Full-time enrollment",
+        "Community service experience",
+        "Part-time students eligible"
+      ],
+      "category": "First Generation",
+      "url": "https://cappex.com/scholarships/d89334d8",
+      "source": "Cappex",
+      "description": "Providing financial assistance to international students pursuing higher education.",
+      "createdAt": "2026-01-23T17:12:21.180205"
+    },
+    {
+      "id": "c7573e16-1107-4416-9dd4-1e4da5b2a638",
+      "title": "Education Innovation Fund",
+      "amount": "$3,000",
+      "deadline": "2026-04-18",
+      "eligibility": [
+        "Full-time enrollment",
+        "Community service experience",
+        "Essay required"
+      ],
+      "category": "Medicine",
+      "url": "https://scholarshipowl.com/awards/6198aa98",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in education through financial support.",
+      "createdAt": "2026-01-23T17:12:22.181697"
+    },
+    {
+      "id": "c19750bc-f7d6-4e1b-a0e0-bc0d99faa795",
+      "title": "Engineering Excellence Fund",
+      "amount": "$5,500",
+      "deadline": "2026-04-27",
+      "eligibility": [
+        "Full-time enrollment",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher",
+        "GPA 3.0 or higher"
+      ],
+      "category": "Medicine",
+      "url": "https://scholarshipowl.com/awards/c61457b4",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in engineering through financial support.",
+      "createdAt": "2026-01-23T17:12:22.181697"
+    },
+    {
+      "id": "573e260c-690e-4553-963b-44dd4c2c3fa0",
+      "title": "Creative Arts Future Leaders Fund",
+      "amount": "$10,000",
+      "deadline": "2026-03-25",
+      "eligibility": [
+        "US Citizens",
+        "Part-time students eligible",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Creative Arts",
+      "url": "https://scholarshipowl.com/awards/14e85b02",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in creative arts through financial support.",
+      "createdAt": "2026-01-23T17:12:22.181697"
+    },
+    {
+      "id": "4e0c6e17-d0a1-4454-ac02-1b8d5e30c850",
+      "title": "Education Innovation Fund",
+      "amount": "$10,000",
+      "deadline": "2026-04-10",
+      "eligibility": [
+        "Undergraduate students",
+        "GPA 3.0 or higher",
+        "Essay required",
+        "First-generation college students",
+        "Demonstrate financial need",
+        "Community service experience"
+      ],
+      "category": "Medicine",
+      "url": "https://scholarshipowl.com/awards/84599f6b",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in law through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "d250b42c-292e-4bc3-a199-c67f573190f1",
+      "title": "Law Excellence Fund",
+      "amount": "$25,000",
+      "deadline": "2026-03-27",
+      "eligibility": [
+        "Full-time enrollment",
+        "US Citizens",
+        "Letters of recommendation required",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Education",
+      "url": "https://scholarshipowl.com/awards/d0c553b9",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in engineering through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "bbbd1948-00a1-43f9-8aca-43f67b50bd18",
+      "title": "Engineering Future Leaders Fund",
+      "amount": "$10,000",
+      "deadline": "2026-02-24",
+      "eligibility": [
+        "Essay required",
+        "Part-time students eligible",
+        "GPA 3.0 or higher",
+        "Graduate students",
+        "US Citizens",
+        "Letters of recommendation required"
+      ],
+      "category": "Education",
+      "url": "https://scholarshipowl.com/awards/a2390233",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in engineering through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "1ba8fbcc-9736-4f5a-bcdc-e302b5cfbf1a",
+      "title": "Medicine Professional Fund",
+      "amount": "$10,000",
+      "deadline": "2026-02-17",
+      "eligibility": [
+        "First-generation college students",
+        "GPA 3.5 or higher",
+        "Part-time students eligible"
+      ],
+      "category": "Creative Arts",
+      "url": "https://scholarshipowl.com/awards/0b1f5a18",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in law through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "9c54dc10-bb1b-4521-b534-0152fe4b59e4",
+      "title": "Engineering Innovation Fund",
+      "amount": "$10,000",
+      "deadline": "2026-03-07",
+      "eligibility": [
+        "Letters of recommendation required",
+        "Part-time students eligible",
+        "GPA 3.0 or higher",
+        "US Citizens"
+      ],
+      "category": "Law",
+      "url": "https://scholarshipowl.com/awards/41f05698",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in engineering through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "2f6e131b-6a6a-4619-9c37-85b1f837435c",
+      "title": "Engineering Excellence Fund",
+      "amount": "$10,000",
+      "deadline": "2026-03-06",
+      "eligibility": [
+        "Community service experience",
+        "Letters of recommendation required",
+        "GPA 3.0 or higher",
+        "GPA 3.5 or higher"
+      ],
+      "category": "Law",
+      "url": "https://scholarshipowl.com/awards/5f4e480a",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in medicine through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "548ad832-84fc-46c4-8fd5-aba1d04bf834",
+      "title": "Medicine Future Leaders Fund",
+      "amount": "$1,000",
+      "deadline": "2026-02-19",
+      "eligibility": [
+        "Demonstrate financial need",
+        "Undergraduate students",
+        "International students welcome"
+      ],
+      "category": "Law",
+      "url": "https://scholarshipowl.com/awards/aa1e508d",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in engineering through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "ad90b4e2-7c77-4303-abb0-e9ffd09ca0f2",
+      "title": "Law Professional Fund",
+      "amount": "$5,500",
+      "deadline": "2026-04-17",
+      "eligibility": [
+        "Undergraduate students",
+        "Graduate students",
+        "GPA 3.0 or higher",
+        "GPA 3.5 or higher",
+        "Essay required"
+      ],
+      "category": "Education",
+      "url": "https://scholarshipowl.com/awards/7d2a0f57",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in education through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "20020eb9-e51b-46a9-92ce-faa661575e57",
+      "title": "Education Professional Fund",
+      "amount": "$1,000",
+      "deadline": "2026-02-07",
+      "eligibility": [
+        "Part-time students eligible",
+        "Graduate students",
+        "GPA 3.0 or higher",
+        "Undergraduate students",
+        "Essay required",
+        "Full-time enrollment"
+      ],
+      "category": "Medicine",
+      "url": "https://scholarshipowl.com/awards/bf2dd9cd",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in creative arts through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "755e983b-def6-42aa-a279-bba09aa4a66c",
+      "title": "Education Future Leaders Fund",
+      "amount": "$25,000",
+      "deadline": "2026-03-09",
+      "eligibility": [
+        "Part-time students eligible",
+        "Graduate students",
+        "International students welcome",
+        "Community service experience",
+        "Full-time enrollment",
+        "Demonstrate financial need"
+      ],
+      "category": "Medicine",
+      "url": "https://scholarshipowl.com/awards/2e760c4d",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in law through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "e98f18e9-2862-4407-b734-e41298dc828b",
+      "title": "Law Professional Fund",
+      "amount": "$1,000",
+      "deadline": "2026-03-06",
+      "eligibility": [
+        "Essay required",
+        "Part-time students eligible",
+        "Demonstrate financial need",
+        "US Citizens"
+      ],
+      "category": "Education",
+      "url": "https://scholarshipowl.com/awards/5b089035",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in medicine through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "8e833568-2a4d-4273-b6d7-cb83c6ccefbe",
+      "title": "Law Innovation Fund",
+      "amount": "$10,000",
+      "deadline": "2026-04-25",
+      "eligibility": [
+        "First-generation college students",
+        "Part-time students eligible",
+        "Undergraduate students"
+      ],
+      "category": "Education",
+      "url": "https://scholarshipowl.com/awards/c4a54f7e",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in law through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "82614545-2c1d-40c0-90d1-781045ff74ae",
+      "title": "Engineering Innovation Fund",
+      "amount": "$10,000",
+      "deadline": "2026-03-14",
+      "eligibility": [
+        "Letters of recommendation required",
+        "Community service experience",
+        "International students welcome"
+      ],
+      "category": "Law",
+      "url": "https://scholarshipowl.com/awards/c2549e7d",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in medicine through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "16df0915-8323-4066-a2be-f5b110ea551d",
+      "title": "Engineering Professional Fund",
+      "amount": "$5,500",
+      "deadline": "2026-03-29",
+      "eligibility": [
+        "Demonstrate financial need",
+        "International students welcome",
+        "Essay required",
+        "Part-time students eligible",
+        "Graduate students"
+      ],
+      "category": "Law",
+      "url": "https://scholarshipowl.com/awards/4d5fe2fe",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in education through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "86d6936c-6445-46fa-9a68-ce691b8f189b",
+      "title": "Law Excellence Fund",
+      "amount": "$10,000",
+      "deadline": "2026-04-07",
+      "eligibility": [
+        "Full-time enrollment",
+        "International students welcome",
+        "First-generation college students",
+        "Part-time students eligible"
+      ],
+      "category": "Engineering",
+      "url": "https://scholarshipowl.com/awards/eb9ada57",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in law through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "55167374-2498-4fa4-92da-2e3132402f67",
+      "title": "Creative Arts Excellence Fund",
+      "amount": "$1,000",
+      "deadline": "2026-02-18",
+      "eligibility": [
+        "GPA 3.5 or higher",
+        "Demonstrate financial need",
+        "Letters of recommendation required"
+      ],
+      "category": "Medicine",
+      "url": "https://scholarshipowl.com/awards/8322e9a5",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in engineering through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "8f8f1aa6-f8a9-4f53-b354-454e3584506b",
+      "title": "Creative Arts Future Leaders Fund",
+      "amount": "$25,000",
+      "deadline": "2026-02-14",
+      "eligibility": [
+        "Community service experience",
+        "International students welcome",
+        "First-generation college students",
+        "Essay required",
+        "Undergraduate students"
+      ],
+      "category": "Medicine",
+      "url": "https://scholarshipowl.com/awards/f1828349",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in creative arts through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "91d4474e-36a5-4259-85ed-39886c9c4075",
+      "title": "Creative Arts Innovation Fund",
+      "amount": "$1,000",
+      "deadline": "2026-03-17",
+      "eligibility": [
+        "Demonstrate financial need",
+        "US Citizens",
+        "Essay required"
+      ],
+      "category": "Creative Arts",
+      "url": "https://scholarshipowl.com/awards/826d52cb",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in creative arts through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "4a9128cf-1efd-431e-8acd-87aa1e548306",
+      "title": "Medicine Professional Fund",
+      "amount": "$5,500",
+      "deadline": "2026-04-16",
+      "eligibility": [
+        "Part-time students eligible",
+        "Full-time enrollment",
+        "Community service experience",
+        "International students welcome",
+        "Graduate students"
+      ],
+      "category": "Creative Arts",
+      "url": "https://scholarshipowl.com/awards/abffd89a",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in law through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "148829ef-3c98-48f8-828b-116d2fc59d48",
+      "title": "Education Innovation Fund",
+      "amount": "$5,500",
+      "deadline": "2026-02-08",
+      "eligibility": [
+        "US Citizens",
+        "Graduate students",
+        "Demonstrate financial need"
+      ],
+      "category": "Creative Arts",
+      "url": "https://scholarshipowl.com/awards/4b914ce6",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in creative arts through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "cde01315-a9b3-4a31-adb7-5c53428d9f52",
+      "title": "Medicine Future Leaders Fund",
+      "amount": "$5,500",
+      "deadline": "2026-04-16",
+      "eligibility": [
+        "Full-time enrollment",
+        "US Citizens",
+        "Community service experience",
+        "Graduate students"
+      ],
+      "category": "Creative Arts",
+      "url": "https://scholarshipowl.com/awards/0c293f46",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in engineering through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    },
+    {
+      "id": "0f044ba9-7e0e-4d8a-8c71-10a7df32fcf5",
+      "title": "Education Excellence Fund",
+      "amount": "$3,000",
+      "deadline": "2026-03-10",
+      "eligibility": [
+        "US Citizens",
+        "Demonstrate financial need",
+        "Graduate students",
+        "Part-time students eligible",
+        "Letters of recommendation required"
+      ],
+      "category": "Education",
+      "url": "https://scholarshipowl.com/awards/59750c4e",
+      "source": "ScholarshipOwl",
+      "description": "Empowering future professionals in creative arts through financial support.",
+      "createdAt": "2026-01-23T17:12:22.182559"
+    }
+  ]
+}
